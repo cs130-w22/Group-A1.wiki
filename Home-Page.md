@@ -15,7 +15,7 @@ You can filter or sort this list of events using the dropdown menus:
 For example, you can filter the list to view only events you've created:
 ![test](https://user-images.githubusercontent.com/7966988/157153775-73a3b0dd-46ef-4bfd-a46c-83033c44eeae.png)
 
-## Edit
+## Edit Event
 For events you've created, an edit button will appear on the event card. Clicking the button will bring up a modal that will allow you to edit the name and description of the event, or delete it completely:
 
 ![image](https://user-images.githubusercontent.com/7966988/157153996-e367814b-c75a-4f35-854b-6407680d1c52.png)
@@ -25,3 +25,5 @@ Hit save after editing the fields (or delete if you just want to delete the even
 # Invites List
 If you have any pending invites, they'll show up on the right side of your screen under **your invites**
 ![image](https://user-images.githubusercontent.com/7966988/157154311-796267af-3308-476e-9970-e9b2efadf985.png)
+
+Clicking the checkmark button will accept the invite and navigate you to the event page. Clicking the X will decline the invite and remove it from your list.
