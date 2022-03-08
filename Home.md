@@ -3,7 +3,9 @@ Welcome to the Group-A1 wiki!
 # Using the App
 For getting started and installation instructions, check the [deployment page](https://github.com/cs130-w22/Group-A1/wiki/Deployment).
 
-## Signing in
+## Authentication
+
+### Signing In
 After the app is up and running, users will be automatically be redirected to the login page:
 
 ![image](https://user-images.githubusercontent.com/7966988/157152447-b8abb024-767c-4d00-aae2-fe7e71bc341e.png)
@@ -22,6 +24,6 @@ If there are any problems with your signin, you'll be shown errors telling you w
 
 Otherwise, your account will be created as a new user!
 
-## After Logging In/Signing Up
+### After Logging In/Signing Up
 - If you access the site from the root page, you'll be redirected to the home page
 - Otherwise, if you got redirected to the login page after accessing a page that requires authentication, you'll be redirected back to that page
