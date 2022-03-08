@@ -1,5 +1,9 @@
 # To Heroku (recommended)
-You can access the [deployed web app](https://cya-client-cs130.herokuapp.com/) on Heroku! Although you won't be able to access anything directly without a session cookie, the [deployed server](https://cya-api-cs130.herokuapp.com/) is also on Heroku. If you'd like to make changes to the deployed version, push a commit to the `prod` branch to automatically deploy your changes to Heroku via Github Actions.
+You can access the [deployed web app](https://cya-client-cs130.herokuapp.com/) on Heroku, where you can access all the functionality! 
+
+(Although you won't be able to access anything directly without a session cookie, the [deployed server](https://cya-api-cs130.herokuapp.com/) is also on Heroku.)
+
+If you'd like to make changes to the deployed version, push a commit to the `prod` branch to automatically deploy your changes to Heroku via Github Actions.
 
 # From Github
 If you'd like to develop and run the app yourself, clone our entire repository. 
