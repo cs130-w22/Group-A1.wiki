@@ -1,11 +1,10 @@
-# Event Page
 This is where all the planning takes place! 
 ![image](https://user-images.githubusercontent.com/7966988/157156801-3d7da4ee-2405-4688-b33f-8f950191c444.png)
 
-## Event Information
+# Event Information
 At the top,  you should see the event name, the creator of the event, and the description (if any). The creation date is at the bottom of the page.
 
-## Availability
+# Availability
 You can toggle between **group schedule** and **my availability**. 
 
 In both views, you will see a time slot for each hour of the day, and a column for each day in the range selected when creating the event.
@@ -19,14 +18,14 @@ If you start selecting on an **unselected** slot, every slot intersected by the 
 
 If you start selecting on an **already selected** slot, every slot intersected by the blue selector box will be deselected.
 
-### Group Schedule
+## Group Schedule
 If others have already added their availability to the event, you can see which time slots are the most popular in the group schedule view.
 
 The darker the bar, the more people are available for that time slot. You can see who's available (and unavailable) for each time slot by hovering over it.
 
 ![image](https://user-images.githubusercontent.com/7966988/157157331-251fe3d2-80b2-44ee-be73-6c9e60fda642.png)
 
-## Sending Invites
+# Sending Invites
 You can invite another user by entering their username into the box on the top right and hitting the Enter key on your keyboard, or by copying the event URL and sending it to them.
 
 ![image](https://user-images.githubusercontent.com/7966988/157157068-9d8a7a66-fd15-457f-814c-f8678214666e.png)
@@ -44,6 +43,7 @@ If you stay on the page without joining, you'll be able to see group availabilit
 
 If you click "Join Event", you'll be added as a member of the event and will be able to access the full functionality!
 
+# Event Options
 ## Archive Event
 If you're the owner of the event page, you'll be able to archive the event using a button on the right hand side:
 ![image](https://user-images.githubusercontent.com/7966988/157158292-cc69acdf-c346-4620-94d6-eff45b7c5d29.png)
@@ -62,3 +62,10 @@ If you'd like to leave an event, click the **leave event** button on the right h
 ![image](https://user-images.githubusercontent.com/7966988/157158903-065b4ea1-3673-41d0-abf7-efe4986a6b62.png)
 
 Note: if you're the owner of an event, you'll still be able to see and edit the event in your events list after leaving it--you just won't be able to participate in it as a member unless you rejoin it.
+
+# Polls
+You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll:
+![image](https://user-images.githubusercontent.com/7966988/157159739-21464b6d-07cb-48ed-a024-644eda58d162.png)
+
+You can set the poll title, the maximum number of votes per user, and define a few options. Hit the save button next to the poll name to finish!
+![image](https://user-images.githubusercontent.com/7966988/157163530-025608a8-eea0-431d-b893-23863ceebbd2.png)
