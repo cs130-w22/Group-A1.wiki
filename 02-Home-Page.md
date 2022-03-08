@@ -28,6 +28,6 @@ Hit save after editing the fields (or delete if you just want to delete the even
 
 # Invite List
 If you have any pending invites, they'll show up on the right side of your screen under **your invites**
-![image](https://user-images.githubusercontent.com/7966988/157154311-796267af-3308-476e-9970-e9b2efadf985.png)
+![image](https://user-images.githubusercontent.com/7966988/157155999-925fe9af-99fc-417f-af00-36ace8e03d98.png)
 
 Clicking the checkmark button will accept the invite and navigate you to the event page. Clicking the X will decline the invite and remove it from your list.
