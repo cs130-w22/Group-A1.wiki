@@ -64,8 +64,5 @@ If you'd like to leave an event, click the **leave event** button on the right h
 Note: if you're the owner of an event, you'll still be able to see and edit the event in your events list after leaving it--you just won't be able to participate in it as a member unless you rejoin it.
 
 # Polls
-You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll:
-![image](https://user-images.githubusercontent.com/7966988/157159739-21464b6d-07cb-48ed-a024-644eda58d162.png)
-
-You can set the poll title, the maximum number of votes per user, and define a few options. Hit the save button next to the poll name to finish!
+You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll. You can set the poll title and define a few options. Hit the save button next to the poll name to finish!
 ![image](https://user-images.githubusercontent.com/7966988/157163530-025608a8-eea0-431d-b893-23863ceebbd2.png)
