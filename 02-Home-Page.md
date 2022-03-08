@@ -6,10 +6,10 @@ You can get back to this page at any point by clicking the logo in the top left 
 The important features on this page are the **event list** and **invite list**.
 
 # Event List
-You can view your list of events (if you're part of any) under **my events**, and clicking one will bring you to the [page for that event](https://github.com/cs130-w22/Group-A1/wiki/Event-Page). 
+You can view your list of events (if you're part of any) under **my events**, and clicking one will bring you to the [page for that event](https://github.com/cs130-w22/Group-A1/wiki/04-Event-Page). 
 
 ## Event Creation
-Clicking the **create event +** button under **my events** will take you to [event creation](https://github.com/cs130-w22/Group-A1/wiki/Create-Event).
+Clicking the **create event +** button under **my events** will take you to [event creation](https://github.com/cs130-w22/Group-A1/wiki/03-Create-Event).
 
 ## Sort/Filter
 You can filter or sort this list of events using the dropdown menus:
