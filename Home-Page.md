@@ -1,6 +1,8 @@
 Once you've logged in, your home page should look something like this:
 ![image](https://user-images.githubusercontent.com/7966988/157153456-b181786d-ec5e-407c-9d2c-597e09090bc2.png)
 
+You can get back to this page at any point by clicking the logo in the top left corner, or by clicking the **home** navigation link.
+
 # Event List
 You can view your list of events (if you're part of any) under **my events**, and clicking one will bring you to the [page for that event](https://github.com/cs130-w22/Group-A1/wiki/Event-Page). 
 
