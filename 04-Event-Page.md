@@ -66,11 +66,11 @@ Note: if you're the owner of an event, you'll still be able to see and edit the 
 # Polls
 
 ## Create Poll
-You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll. You can set the poll title and define a few options. Hit the save button next to the poll name to finish!
+You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll. You can set the poll title, set the max number of votes per user, and define a few options. Hit the save button next to the poll name to finish!
 ![image](https://user-images.githubusercontent.com/7966988/157168191-1bfc0b23-23c9-4c30-bf1e-211571dd3175.png)
 
 ## Voting
-Click the checkbox next to an option to add your vote! 
+Click the checkbox next to an option to add your vote! Once you reach your limit of votes, you won't be able to add any more votes.
 
 ![image](https://user-images.githubusercontent.com/7966988/157168156-4663ac64-db1a-434b-a3c9-32e56fc73d39.png)
 
