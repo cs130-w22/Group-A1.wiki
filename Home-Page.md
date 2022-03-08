@@ -3,6 +3,8 @@ Once you've logged in, your home page should look something like this:
 
 You can get back to this page at any point by clicking the logo in the top left corner, or by clicking the **home** navigation link.
 
+The important features on this page are the **event list** and **invite list**.
+
 # Event List
 You can view your list of events (if you're part of any) under **my events**, and clicking one will bring you to the [page for that event](https://github.com/cs130-w22/Group-A1/wiki/Event-Page). 
 
@@ -24,7 +26,7 @@ For events you've created, an edit button will appear on the event card. Clickin
 
 Hit save after editing the fields (or delete if you just want to delete the event outright) to save y our changes, or cancel to go back to the main display.
 
-# Invites List
+# Invite List
 If you have any pending invites, they'll show up on the right side of your screen under **your invites**
 ![image](https://user-images.githubusercontent.com/7966988/157154311-796267af-3308-476e-9970-e9b2efadf985.png)
 
