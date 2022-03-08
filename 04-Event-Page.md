@@ -67,19 +67,20 @@ Note: if you're the owner of an event, you'll still be able to see and edit the 
 
 ## Create Poll
 You can create a poll by clicking the **+ add poll** button. You'll be shown a form in a modal to configure your new poll. You can set the poll title and define a few options. Hit the save button next to the poll name to finish!
-![image](https://user-images.githubusercontent.com/7966988/157163530-025608a8-eea0-431d-b893-23863ceebbd2.png)
-
-## Editing
-You can click the **edit poll** button on a poll card to edit it:
-![image](https://user-images.githubusercontent.com/7966988/157163725-dc52d9ba-2dfa-4d2b-9cef-18cd2e8a37ef.png)
-
-You can click the **add option** button to add a new option to your poll, or the pencil icon to edit an existing option.
-![image](https://user-images.githubusercontent.com/7966988/157163773-a60801bd-6fc0-4d98-9f16-92c4f91d9ae6.png)
+![image](https://user-images.githubusercontent.com/7966988/157168191-1bfc0b23-23c9-4c30-bf1e-211571dd3175.png)
 
 ## Voting
 Click the checkbox next to an option to add your vote! 
 
-![image](https://user-images.githubusercontent.com/7966988/157163870-71fb6ab0-82c0-4a29-9fa7-f70ed9c59aa8.png)
+![image](https://user-images.githubusercontent.com/7966988/157168156-4663ac64-db1a-434b-a3c9-32e56fc73d39.png)
 
 Hover over the vote count to see  who's voted on an option:
-![image](https://user-images.githubusercontent.com/7966988/157163901-f1c9b0d8-39d6-43f4-b70f-6c85a36804a0.png)
+![image](https://user-images.githubusercontent.com/7966988/157168170-5abf3aa8-d2c1-43f4-8fe0-c62e1ce296a5.png)
+
+## Editing
+You can click the **edit poll** button on a poll card to edit it:
+![image](https://user-images.githubusercontent.com/7966988/157168049-17e2e143-6ff9-42ae-9911-2a0eb5bfa43d.png)
+
+You can click the **add option** button to add a new option to your poll, or the pencil icon to edit an existing option.
+
+![image](https://user-images.githubusercontent.com/7966988/157168112-07f50ae3-e6a6-4175-aeb4-7ba9d63833a3.png)
